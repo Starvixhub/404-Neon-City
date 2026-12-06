@@ -8,12 +8,12 @@ A cinematic cyberpunk-inspired 404 experience built with pure HTML, CSS, and Jav
 
 **404 Neon City** transforms a simple page-not-found experience into an atmospheric futuristic city scene, combining a layered skyline, neon lighting, rain, fog, animated road elements, interactive cursor particles, and a cinematic transition into the city.
 
-## ✨ Features
+## Features
 
-* 🌃 **Cyberpunk Neon City Environment**
+* **Cyberpunk Neon City Environment**
   A layered futuristic city scene built entirely with HTML and CSS.
 
-* 🌙 **Atmospheric Moonlit Sky**
+* **Atmospheric Moonlit Sky**
   A glowing moon and layered gradients create the nighttime atmosphere.
 
 * 🏙️ **Layered City Skyline**
