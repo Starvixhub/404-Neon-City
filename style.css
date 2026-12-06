@@ -1,3 +1,5 @@
+
+
 * {
     margin: 0;
     padding: 0;
@@ -1052,5 +1054,85 @@ h1 span {
     .location {
         font-size: 8px;
         letter-spacing: 3px;
+    }
+}
+
+
+
+
+/* =========================
+   NEON CITY FOOTER
+========================= */
+.realm-footer {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 25;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background: rgba(2, 2, 12, .72);
+    border-top: 1px solid rgba(0, 217, 255, .22);
+    box-shadow: 0 -5px 24px rgba(0, 217, 255, .06);
+    backdrop-filter: blur(8px);
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.footer-project {
+    color: var(--pink);
+    text-shadow: 0 0 10px rgba(255, 43, 214, .55);
+    font-weight: 700;
+}
+
+.footer-credit {
+    color: rgba(225, 235, 255, .62);
+    text-align: center;
+}
+
+.footer-credit span {
+    color: var(--blue);
+    text-shadow: 0 0 9px rgba(0, 217, 255, .45);
+    font-weight: 700;
+}
+
+.footer-brands {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-brands a {
+    color: rgba(200, 235, 255, .8);
+    text-decoration: none;
+    transition: color .25s ease, text-shadow .25s ease;
+}
+
+.footer-brands a:hover {
+    color: var(--blue);
+    text-shadow: 0 0 10px var(--blue);
+}
+
+.footer-divider {
+    color: var(--pink);
+    text-shadow: 0 0 8px var(--pink);
+}
+
+@media (max-width: 700px) {
+    .realm-footer {
+        min-height: 0;
+        padding: 10px 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 14px;
+        font-size: 8px;
+        letter-spacing: 1px;
+        white-space: normal;
     }
 }
