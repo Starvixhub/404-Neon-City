@@ -135,9 +135,9 @@ The project is a static HTML/CSS/JavaScript experience and can be deployed direc
 
 This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
-## Author
+## Design & Development
 
-**StarvixHub**
+**StarvixHub** | **StarvixDeev**
 
 Designed and developed by **Sina Rezaei**.
 
