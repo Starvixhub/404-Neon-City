@@ -18,37 +18,26 @@ A cinematic cyberpunk-inspired 404 experience built with pure HTML, CSS, and Jav
 
 * **Layered City Skyline**
   Five individually styled buildings with generated neon window patterns.
-
 * **Animated Neon Signs**
   Pink, blue, and purple neon signs with glow and flickering effects.
-
 * **CSS-Built Futuristic Car**
   A custom car constructed from CSS elements, including the roof, windows, headlights, body, and wheels.
-
 * **CSS-Built Character**
   A stylized character assembled from individual CSS elements.
-
 * **Dynamic Rain System**
   JavaScript generates 220 individual rain drops with randomized position, height, opacity, speed, and animation delay.
-
 * **Animated Fog Effects**
   Layered fog elements continuously move across the scene to add atmospheric depth.
-
 * **Animated Neon Road Lines**
   Glowing road lines move across the foreground using CSS animations.
-
 * **Interactive Neon Cursor Particles**
   Mouse movement generates temporary pink and cyan particles around the cursor.
-
 * **Neon Pulse & Glow Effects**
   Multiple elements use animated neon lighting, glow, and pulse effects.
-
 * **Interactive Enter the City Button**
   The button triggers a smooth fade-out transition before navigating to the root path.
-
 * **Responsive Layout**
   A dedicated mobile breakpoint adjusts the scene, character, car, signs, typography, and content for smaller screens.
-
 * **Vanilla HTML, CSS & JavaScript**
   Built without front-end frameworks or UI libraries.
 
@@ -144,7 +133,7 @@ The project is a static HTML/CSS/JavaScript experience and can be deployed direc
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
 ## Author
 
