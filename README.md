@@ -137,7 +137,7 @@ This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for det
 
 ## Design & Development
 
-**StarvixHub** | **StarvixDeev**
+**StarvixHub** | **StarvixDev**
 
 Designed and developed by **Sina Rezaei**.
 
